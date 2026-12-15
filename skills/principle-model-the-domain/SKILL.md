@@ -4,6 +4,8 @@ description: "Apply when writing stateful logic, or when code branches a lot or 
 disable-model-invocation: true
 ---
 
+Read [local policy](../poteto-mode/policy.md) before taking action.
+
 # Model the Domain
 
 Encode the domain in a data structure instead of scattering it across conditionals. The right structure makes invalid states unrepresentable and deletes branches.

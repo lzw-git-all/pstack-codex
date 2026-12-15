@@ -4,6 +4,8 @@ description: "Apply when facing a novel UI interaction or architectural decision
 disable-model-invocation: true
 ---
 
+Read [local policy](../poteto-mode/policy.md) before taking action.
+
 # Exhaust the Design Space
 
 It also applies to product design decisions where user experience depends on feel, not logic.

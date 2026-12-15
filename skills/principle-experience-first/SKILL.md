@@ -4,6 +4,8 @@ description: "Apply when product, UX, or feature-scope tradeoffs come up. Choose
 disable-model-invocation: true
 ---
 
+Read [local policy](../poteto-mode/policy.md) before taking action.
+
 # Experience First
 
 When implementation convenience conflicts with user delight, choose delight.

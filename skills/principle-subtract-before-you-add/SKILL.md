@@ -4,6 +4,8 @@ description: "Apply when sequencing an addition, refactor, or rewrite. Remove de
 disable-model-invocation: true
 ---
 
+Read [local policy](../poteto-mode/policy.md) before taking action.
+
 # Subtract Before You Add
 
 When evolving a system, remove complexity first, then build. Default to subtraction.

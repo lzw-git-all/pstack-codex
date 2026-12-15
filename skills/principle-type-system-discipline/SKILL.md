@@ -4,6 +4,8 @@ description: "Apply when designing types, reviewing a function signature, or wri
 disable-model-invocation: true
 ---
 
+Read [local policy](../poteto-mode/policy.md) before taking action.
+
 # Type System Discipline
 
 Make the compiler reject impossible states, mismatched primitives, and unhandled variants.
@@ -12,4 +14,4 @@ Make the compiler reject impossible states, mismatched primitives, and unhandled
 - **External data is untyped until parsed.** JSON, RPC payloads, CLI args, config, environment variables, and database rows go through a parse function at the boundary that returns the typed model.
 - **Derive types from authoritative schemas.** When a schema file owns a shape, derive the type from it instead of hand-rolling a parallel one.
 
-For TypeScript syntax, see the **typescript-best-practices** skill.
+For C++, use explicit constructors, scoped enums, ownership types and exhaustive variant handling within the project language standard.
